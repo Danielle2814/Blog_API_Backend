@@ -16,7 +16,7 @@ API REST pour gérer un blog simple ayant des fonctionnalités CRUD permettant l
 
 1. Clone le projet :
 ```bash
-git clone https://github.com/YOUR_USERNAME/blog_api.git
+git clone https://github.com/Danielle2814/Blog_API_Backend.git
 cd blog_api
 ```
 
