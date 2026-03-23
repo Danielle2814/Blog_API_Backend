@@ -14,7 +14,7 @@ const swaggerOptions = {
   definition: {
     openapi: '3.0.0',
     info: {
-      title: 'Blog API',
+      title: 'Taf1 EC1 INF222',
       version: '1.0.0',
       description: 'API REST pour gérer un blog simple',
     },
